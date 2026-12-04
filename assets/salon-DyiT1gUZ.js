@@ -1,0 +1,1 @@
+var e=new URL(`salon-BxYt79or.webp`,import.meta.url).href;export{e as t};

@@ -1,0 +1,1 @@
+var e=new URL(`calle-BpIbR_qc.webp`,import.meta.url).href;export{e as t};

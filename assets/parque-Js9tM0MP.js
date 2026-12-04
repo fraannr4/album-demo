@@ -1,0 +1,1 @@
+var e=new URL(`parque-CaU8N0sG.webp`,import.meta.url).href;export{e as t};

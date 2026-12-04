@@ -1,0 +1,1 @@
+var e=new URL(`abril-Cd52BZO9.webp`,import.meta.url).href;export{e as t};
