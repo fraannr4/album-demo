@@ -1,0 +1,1 @@
+export{t as ARTE,n as prepararArte}from"./recursos-CTCFO0jc.js";
